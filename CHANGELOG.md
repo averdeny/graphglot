@@ -2,6 +2,14 @@
 
 <!-- version list -->
 
+## v0.14.4 (2027-01-01)
+
+### Bug Fixes
+
+- Bump certifi, filelock, virtualenv for security audit
+  ([`2eae815`](https://github.com/averdeny/graphglot/commit/2eae8154e9e885ffd9c0c19a88170ae815a8e051))
+
+
 ## v0.14.3 (2026-10-05)
 
 ### Bug Fixes
